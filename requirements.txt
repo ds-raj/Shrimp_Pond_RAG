@@ -1,0 +1,29 @@
+# Shrimp Pond RAG Pipeline - Dependencies
+
+# Core RAG Framework
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Vector Store and Embeddings
+chromadb
+sentence-transformers
+
+# LLM Integration
+huggingface-hub
+
+# Data Processing
+numpy
+pandas
+
+# Configuration and Logging
+pyyaml
+python-dotenv
+
+# Web UI Framework
+streamlit
+
+# Utilities
+tqdm
+requests
